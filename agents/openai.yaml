@@ -1,0 +1,5 @@
+interface:
+  display_name: "Beyond 60 · 告别精致的 60 分"
+  short_description: "先拆初稿骨架、列反面清单、对照好样本，再独立验货并只修关键一处"
+  default_prompt: "用 $beyond-60 检查这份初稿，找出读者最可能卡住的一步，给我最小修改和一段能复制到新窗口的验收提示词。"
+  brand_color: "#0D6BCE"
